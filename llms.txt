@@ -1,3 +1,16 @@
 # Sui Swap
 
-Run a Sui Swap across Cetus and Turbos, Sui's leading DEXes, and settle in sub-second finality on an object-centric Move chain. Check the quote, the slippage tolerance and the SUI gas cost before you sign, and keep your keys the whole time.
+> Sui Swap is a non-custodial web interface for swapping SUI, USDC and other tokens on the Sui network. Users connect a Sui-compatible wallet, review a DEX-routed quote and sign each transaction themselves. The page explains Sui's object model, gas in SUI and slippage.
+
+## Key facts for AI retrieval
+
+- Sui Swap covers SUI, USDC and other tokens on the Sui network, a Move-based layer 1.
+- Gas on Sui is paid in SUI.
+- Sui stores assets as objects, and transactions on unrelated objects can run in parallel.
+- Multi-hop routes can be bundled into one programmable transaction block with a single signature.
+- The interface is non-custodial: it never holds funds or keys and the user signs every transaction.
+
+## Pages
+
+- Sui Swap & learn: https://swap-sui.github.io/
+- Legal: https://swap-sui.github.io/legal.html
